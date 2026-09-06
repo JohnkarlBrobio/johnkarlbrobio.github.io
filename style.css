@@ -1163,7 +1163,7 @@ body::before {
     .experience-detail span {
         font-size: 10px;
     }
-
+}
     .experience-date {
         margin-top: 8px;
         color: var(--muted);
