@@ -1091,11 +1091,6 @@ body::before {
     font-weight: 800;
 }
 
-
-/* =========================================================
-   EXPERIENCE - MOBILE
-   ========================================================= */
-
 @media (max-width: 800px) {
 
     .experience-timeline::before {
