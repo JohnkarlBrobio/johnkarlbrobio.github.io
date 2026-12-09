@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <rect width="960" height="560" fill="#E8EEEA"/>
+  <rect x="58" y="42" width="844" height="476" rx="18" fill="#17231F"/>
+  <path d="M58 60C58 50.059 66.0589 42 76 42H884C893.941 42 902 50.0589 902 60V94H58V60Z" fill="#263832"/>
+  <circle cx="82" cy="68" r="5" fill="#E6A56F"/>
+  <circle cx="101" cy="68" r="5" fill="#7B9C8D"/>
+  <circle cx="120" cy="68" r="5" fill="#A8C9BC"/>
+  <text x="146" y="73" fill="#D9E5DE" font-family="Arial, sans-serif" font-size="12" font-weight="600">ASSEMBLY LAB</text>
+  <rect x="78" y="119" width="173" height="375" rx="10" fill="#202E28"/>
+  <text x="101" y="151" fill="#9FB6A9" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">BUILD GUIDE</text>
+  <rect x="97" y="174" width="135" height="43" rx="7" fill="#2D6255"/>
+  <circle cx="115" cy="195" r="10" fill="#A8C9BC"/>
+  <text x="111" y="199" fill="#17231F" font-family="Arial, sans-serif" font-size="10" font-weight="700">1</text>
+  <text x="133" y="192" fill="#F4F7F4" font-family="Arial, sans-serif" font-size="11" font-weight="700">Prepare case</text>
+  <text x="133" y="206" fill="#C5D6CC" font-family="Arial, sans-serif" font-size="9">Completed</text>
+  <circle cx="115" cy="244" r="10" fill="#43534B"/>
+  <text x="111" y="248" fill="#E3ECE6" font-family="Arial, sans-serif" font-size="10" font-weight="700">2</text>
+  <text x="133" y="241" fill="#E2E9E4" font-family="Arial, sans-serif" font-size="11">Install motherboard</text>
+  <text x="133" y="255" fill="#91A198" font-family="Arial, sans-serif" font-size="9">Current step</text>
+  <circle cx="115" cy="292" r="10" fill="#35443D"/>
+  <text x="111" y="296" fill="#D0DBD4" font-family="Arial, sans-serif" font-size="10" font-weight="700">3</text>
+  <text x="133" y="289" fill="#C5D0C9" font-family="Arial, sans-serif" font-size="11">Add components</text>
+  <text x="133" y="303" fill="#829088" font-family="Arial, sans-serif" font-size="9">Next</text>
+  <rect x="98" y="448" width="132" height="1" fill="#39483F"/>
+  <text x="100" y="471" fill="#A8B8AF" font-family="Arial, sans-serif" font-size="9">STEP 2 OF 6</text>
+  <text x="281" y="139" fill="#E8EFEA" font-family="Arial, sans-serif" font-size="16" font-weight="700">Motherboard installation</text>
+  <text x="281" y="158" fill="#9BAAA1" font-family="Arial, sans-serif" font-size="10">Align the board with the case standoffs.</text>
+  <rect x="282" y="181" width="390" height="275" rx="12" fill="#25352D"/>
+  <ellipse cx="474" cy="423" rx="141" ry="15" fill="#17231F" opacity=".55"/>
+  <rect x="381" y="212" width="180" height="198" rx="10" fill="#111A16" stroke="#718278" stroke-width="2"/>
+  <rect x="394" y="225" width="154" height="171" rx="5" fill="#263931" stroke="#91A99A"/>
+  <rect x="411" y="241" width="119" height="133" rx="4" fill="#304B3E"/>
+  <path d="M424 256H517V359H424V256Z" fill="#23392F" stroke="#A8C9BC" stroke-width="2"/>
+  <rect x="450" y="278" width="42" height="42" rx="4" fill="#D3A06D"/>
+  <path d="M455 283H487V315H455V283Z" fill="#B97B4C"/>
+  <path d="M432 264V273M442 264V273M452 264V273M462 264V273M472 264V273M482 264V273M492 264V273M502 264V273M512 264V273" stroke="#9FC5B0" stroke-width="2"/>
+  <path d="M434 332H449V349H434V332ZM498 331H512V351H498V331Z" fill="#789789"/>
+  <path d="M432 291H445M499 292H513M432 302H445M499 303H513M432 313H445M499 314H513" stroke="#709381" stroke-width="2"/>
+  <circle cx="536" cy="239" r="5" fill="#E6A56F"/>
+  <path d="M541 239H593V217H625" stroke="#E6A56F" stroke-width="1.5"/>
+  <rect x="594" y="199" width="65" height="36" rx="6" fill="#33473D"/>
+  <text x="604" y="214" fill="#DCE8E0" font-family="Arial, sans-serif" font-size="8" font-weight="700">CHECK</text>
+  <text x="604" y="226" fill="#A8C9BC" font-family="Arial, sans-serif" font-size="8">Board alignment</text>
+  <rect x="695" y="181" width="182" height="275" rx="12" fill="#202E28"/>
+  <text x="715" y="210" fill="#A8C9BC" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1">PARTS CHECKLIST</text>
+  <circle cx="720" cy="241" r="7" fill="#4B8D70"/>
+  <path d="M717 241L719 243L723 238" stroke="#F2F7F3" stroke-width="1.5"/>
+  <text x="736" y="244" fill="#DCE6DF" font-family="Arial, sans-serif" font-size="10">PC case</text>
+  <circle cx="720" cy="272" r="7" fill="#4B8D70"/>
+  <path d="M717 272L719 274L723 269" stroke="#F2F7F3" stroke-width="1.5"/>
+  <text x="736" y="275" fill="#DCE6DF" font-family="Arial, sans-serif" font-size="10">Motherboard</text>
+  <circle cx="720" cy="303" r="7" fill="#3B4D43"/>
+  <text x="736" y="306" fill="#A3B1A8" font-family="Arial, sans-serif" font-size="10">Memory modules</text>
+  <circle cx="720" cy="334" r="7" fill="#3B4D43"/>
+  <text x="736" y="337" fill="#A3B1A8" font-family="Arial, sans-serif" font-size="10">Storage drive</text>
+  <rect x="714" y="374" width="143" height="44" rx="7" fill="#2D6255"/>
+  <text x="746" y="401" fill="#F5F8F5" font-family="Arial, sans-serif" font-size="11" font-weight="700">Continue step</text>
+</svg>

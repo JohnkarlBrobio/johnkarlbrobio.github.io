@@ -1,697 +1,411 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>John Karl Brobio | Portfolio</title>
-
-    <meta name="description"
-        content="Portfolio of John Karl Brobio, a fresh Bachelor of Science in Information Technology graduate.">
-
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="John Karl Brobio is an IT graduate focused on IT support, front-end development, and practical automation.">
+    <meta name="theme-color" content="#f6f7f5">
+    <title>John Karl Brobio — IT Support &amp; Front-End Development</title>
+    <link rel="stylesheet" href="style.css?v=5">
+    <script src="script.js?v=2" defer></script>
 </head>
-
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <header class="header">
-
-        <nav class="navbar">
-
-            <a href="#home" class="logo">
-                John Karl<span>.</span>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="John Karl Brobio, home">
+                <span class="brand-mark" aria-hidden="true">JK</span>
+                <span>John Karl<span class="brand-period">.</span></span>
             </a>
 
-            <button class="menu-button" id="menuButton">
-                ☰
+            <button class="menu-toggle" id="menuToggle" type="button" aria-controls="primaryNavigation" aria-expanded="false" aria-label="Open navigation">
+                <span></span>
+                <span></span>
             </button>
 
-            <ul class="nav-links" id="navLinks">
-
-                <li>
-                    <a href="#home">Home</a>
-                </li>
-
-                <li>
-                    <a href="#about">About</a>
-                </li>
-
-                <li>
-                    <a href="#skills">Skills</a>
-                </li>
-
-                <li>
-                    <a href="#experience">Experience</a>
-                </li>
-                
-                <li>
-                    <a href="#projects">Projects</a>
-                </li>
-
-                <li>
-                    <a href="#contact">Contact</a>
-                </li>
-
-            </ul>
-
+            <div class="nav-panel" id="primaryNavigation">
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#services">Services</a></li>
+                </ul>
+                <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+            </div>
         </nav>
-
     </header>
 
-    <main>
-
-        <section id="home" class="hero">
-
-            <div class="hero-content">
-
-                <p class="eyebrow">
-                    INFORMATION TECHNOLOGY GRADUATE
-                </p>
-
-                <h1>
-                    Hi, I'm <span>John Karl Brobio</span>
-                </h1>
-
-                <h2>
-                    IT Graduate | IT Support | Technical Support | Web Development
-                </h2>
-
-                <p class="hero-description">
-                    Computer Hardware • Troubleshooting • Web Development • System Development
-                </p>
-
-                <div class="hero-buttons">
-
-                    <a href="#projects" class="button primary-button">
-                        View My Work
-                    </a>
-
-                    <a href="#contact" class="button outline-button">
-                        Get In Touch
-                    </a>
-
+    <main id="main">
+        <section class="hero container" id="home" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="availability-dot" aria-hidden="true"></span> IT GRADUATE <span class="eyebrow-divider">/</span> OPEN TO OPPORTUNITIES</p>
+                <h1 id="hero-title">John Karl<br><span>Brobio.</span></h1>
+                <p class="hero-role">IT Support <span>·</span> Front-End Development <span>·</span> AI Automation</p>
+                <p class="hero-intro">I’m a 2026 Information Technology graduate who enjoys solving practical tech problems and building clear, useful web experiences. I’m growing my skills in thoughtful, human-centered automation.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+                    <a class="button button-text" href="#contact">Get in touch <span aria-hidden="true">→</span></a>
                 </div>
-
+                <div class="hero-meta">
+                    <span>Based in the Philippines</span>
+                    <span class="meta-line" aria-hidden="true"></span>
+                    <span>BS Information Technology · CvSU</span>
+                </div>
             </div>
 
-
-<div class="hero-profile">
-
-    <div class="profile-frame">
-
-        <img
-            src="image.jpeg"
-            alt="John Karl Brobio"
-            class="profile-image"
-        >
-
-    </div>
-
-</div>
-        </section>
-      
-
-        <section id="about" class="section">
-
-            <div class="section-heading">
-
-                <p>ABOUT ME</p>
-
-            </div>
-
-
-            <div class="about-layout">
-
-                <div class="about-description">
-
-                    <p>
-                        I’m a Bachelor of Science in Information Technology graduate with hands-on experience in web development, system development, computer hardware, troubleshooting, and database concepts.
-                    </p> 
-                  
-                  <p>During my internship, I worked with real-world data management tasks and developed an organizational website to simplify data entry and information handling. 
-                    I also developed academic projects including a Virtual Reality PC Assembly and Configuration Simulator using Unity and C#.
-                    </p>
-                  <p>I’m currently seeking an entry-level opportunity in IT Support, Technical Support, Helpdesk, or related IT roles where I can apply my skills, learn from experienced professionals, and grow as an IT professional..
-                    </p>
-
+            <div class="hero-visual">
+                <div class="portrait-frame">
+                    <img src="image.jpeg" alt="John Karl Brobio in his graduation attire">
                 </div>
-
-
-                <div class="about-details">
-
-                    <div class="detail-card">
-
-                        <span>Education</span>
-
-                        <strong>
-                            Bachelor of Science in Information Technology
-                        </strong>
-
-                    </div>
-
-
-                    <div class="detail-card">
-
-                        <span>Graduated</span>
-
-                        <strong>
-                            2026
-                        </strong>
-
-                    </div>
-
-
-                    <div class="detail-card">
-
-                        <span>University</span>
-
-                        <strong>
-                            Cavite State University - Main Campus
-                        </strong>
-
-                    </div>
-
-
-                    <div class="detail-card">
-
-                        <span>Career Status</span>
-
-                        <strong>
-                            Fresh Graduate
-                        </strong>
-
-                    </div>
-
+                <div class="portrait-note">
+                    <span class="note-icon" aria-hidden="true">✳</span>
+                    <span><strong>Curious by nature.</strong><br>Practical by design.</span>
                 </div>
-
+                <span class="portrait-index" aria-hidden="true">01 / 04</span>
             </div>
-
         </section>
 
-        <section id="skills" class="section skills-section">
-
-            <div class="section-heading">
-
-            <p>SKILLS</p>
-
-                <h2>
-                    TECHNICAL SKILLS
-                </h2>
-
+        <section class="section about-section" id="about" aria-labelledby="about-title">
+            <div class="container about-layout">
+                <div class="section-intro">
+                    <p class="eyebrow">A LITTLE ABOUT ME</p>
+                    <h2 id="about-title">People-first IT.<br><span>Thoughtful digital work.</span></h2>
+                </div>
+                <div class="about-copy">
+                    <p class="lead-copy">I’m a Bachelor of Science in Information Technology graduate from Cavite State University, with hands-on experience across web development, data management, computer hardware, and troubleshooting.</p>
+                    <p>During my internship with the Parole and Probation Administration, I supported digital record and biometric processing and developed a web-based tool to help staff record and manage information. I’ve also worked on academic projects, including a virtual reality PC assembly simulator built with Unity and C#.</p>
+                    <p>I’m looking for an entry-level opportunity where I can contribute, keep learning, and make technology easier to use—whether that means supporting people, building a better web experience, or exploring practical automation.</p>
+                    <div class="about-facts">
+                        <div><span>Education</span><strong>BS in Information Technology</strong></div>
+                        <div><span>Graduated</span><strong>2026</strong></div>
+                        <div><span>University</span><strong>Cavite State University</strong></div>
+                        <div><span>Focus</span><strong>Support &amp; development</strong></div>
+                    </div>
+                </div>
             </div>
-
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-
-                    <div class="skill-number">
-                        01
-                    </div>
-
-                    <h3>
-                        IT SUPPORT
-                    </h3>
-
-                    <p>
-                        • Technical Support
-                        • Desktop Support
-                        • Troubleshooting
-                        • Computer Hardware 
-                        • PC Assembly
-                        • Basic Networking
-                    </p>
-                   <br>
-
-                  <p> 
-                    Providing basic technical assistance, diagnosing 
-                    common hardware and software issues, and supporting 
-                    computer setup and maintenance.
-                 </p>
-                </div>
-
-
-                <div class="skill-card">
-
-                    <div class="skill-number">
-                        02
-                    </div>
-
-                    <h3>
-                        WEB DEVELOPMENT
-                    </h3>
-
-                    <p>
-                        • HTML & CSS
-                        • JavaScript
-                        • PHP
-                    </p>
-                  <br>
-                  <p> 
-                    Building responsive websites and implementing 
-                    interactive features for user-friendly web experiences
-                  </p>
-
-                </div>
-
-
-                <div class="skill-card">
-
-                    <div class="skill-number">
-                        03
-                    </div>
-
-                    <h3>
-                        PROGRAMMING
-                    </h3>
-
-                    <p>
-                        • Python
-                        • Java
-                        • C#
-                    </p>
-
-                  <br> 
-                   <p>
-                     Programming fundamentals, application development,
-                     and problem-solving.
-                   </p>
-                </div>
-
-
-                <div class="skill-card">
-
-                    <div class="skill-number">
-                        04
-                    </div>
-
-                    <h3>
-                        DATABASE
-                    </h3>
-
-                    <p>
-                        • MySQL
-                        • Basic SQL
-                    </p>
-
-                  <br>
-
-                  <p>Managing structured data and working with
-                    databases using basic SQL queries and data 
-                    organization techniques.
-                  </p>
-
-                </div>
-
-
-                <div class="skill-card">
-
-                    <div class="skill-number">
-                        05
-                    </div>
-
-                    <h3>
-                        TOOLS & PLATFORM
-                    </h3>
-
-                    <p>
-                        • Unity
-                        • GitHub
-                        • VS Code
-                    </p>
-                  <br>
-
-                  <p>
-                    Using development tools for building, testing,
-                    managing, and maintaining software and interactive projects.
-                  </p>
-                
-                </div>
-
-            </div>
-
         </section>
 
-        <section id="experience" class="section experience-section">
-
-    <div class="section-heading">
-        <p>EXPERIENCE</p>
-        <h2>Where I gained practical experience</h2>
-    </div>
-
-    <div class="experience-timeline">
-
-        <article class="experience-card">
-
-            <div class="experience-marker">
-                <span></span>
-            </div>
-
-            <div class="experience-content">
-
-                <div class="experience-header">
-
+        <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+            <div class="container">
+                <div class="section-heading">
                     <div>
-                        <span class="experience-type">
-                            INTERNSHIP / OJT
-                        </span>
-
-                        <h3>
-                            Information Technology Intern
-                        </h3>
-
-                        <h4>
-                            Parole and Probation Administration
-                        </h4>
-
-                        <p class="experience-date">
-                            February 2026 - May 2026
-                        </p>
+                        <p class="eyebrow">WHAT I BRING</p>
+                        <h2 id="skills-title">Technical skills</h2>
                     </div>
-
-                    <span class="experience-number">
-                        01
-                    </span>
-
+                    <p class="section-note">A practical toolkit built through coursework, projects, and hands-on experience.</p>
                 </div>
 
-                <p class="experience-description">
-                    Gained hands-on experience in a professional environment 
-                    through digital record management, data encoding, biometric 
-                    processing, and the development of a web-based solution for 
-                    data recording and management.
-                </p>
-
-                <div class="experience-details">
-
-                    <div class="experience-detail">
-                        <strong>01</strong>
-                        <span>
-                            Encoded and organized client records
-                            accurately.
-                        </span>
-                    </div>
-
-                    <div class="experience-detail">
-                        <strong>02</strong>
-                        <span>
-                            Assisted in processing and recording
-                            client biometric information.
-                        </span>
-                    </div>
-
-                    <div class="experience-detail">
-                        <strong>03</strong>
-                        <span>
-                            Developed a web-based solution to simplify 
-                            data recording and management for staff.
-                        </span>
-                    </div>
-
-                    <div class="experience-detail">
-                        <strong>04</strong>
-                        <span>
-                            Applied programming, database, and
-                            troubleshooting skills to real-world
-                            tasks.
-                        </span>
-                    </div>
-
+                <div class="skills-grid">
+                    <article class="skill-group">
+                        <span class="skill-index">01</span>
+                        <h3>IT support</h3>
+                        <ul class="skill-list">
+                            <li>Technical &amp; desktop support</li>
+                            <li>Hardware troubleshooting</li>
+                            <li>PC assembly &amp; setup</li>
+                            <li>Basic networking</li>
+                        </ul>
+                    </article>
+                    <article class="skill-group">
+                        <span class="skill-index">02</span>
+                        <h3>Web development</h3>
+                        <ul class="skill-list">
+                            <li>HTML &amp; CSS</li>
+                            <li>JavaScript</li>
+                            <li>PHP</li>
+                            <li>Responsive web layouts</li>
+                        </ul>
+                    </article>
+                    <article class="skill-group">
+                        <span class="skill-index">03</span>
+                        <h3>Programming &amp; data</h3>
+                        <ul class="skill-list">
+                            <li>Python, Java &amp; C#</li>
+                            <li>MySQL</li>
+                            <li>Basic SQL</li>
+                            <li>Data organization</li>
+                        </ul>
+                    </article>
+                    <article class="skill-group">
+                        <span class="skill-index">04</span>
+                        <h3>Tools &amp; platforms</h3>
+                        <ul class="skill-list">
+                            <li>Unity</li>
+                            <li>GitHub</li>
+                            <li>Visual Studio Code</li>
+                            <li>Database concepts</li>
+                        </ul>
+                    </article>
                 </div>
-
-                <div class="experience-technologies">
-                    <span>Web Development</span>
-                    <span>Database</span>
-                    <span>Data Management</span>
-                    <span>Troubleshooting</span>
-                </div>
-
             </div>
-
-        </article>
-
-    </div>
-
-</section>
-        
-        <section id="projects" class="section">
-
-            <div class="section-heading">
-
-                <p>PROJECTS</p>
-
-                <h2>
-                    Projects I've worked on
-                </h2>
-
-            </div>
-
-
-            <div class="projects-grid">
-
-                <article class="project-card">
-
-                    <div class="project-top">
-
-                        <span class="project-number">
-                            01
-                        </span>
-
-                        <span class="project-type">
-                            CAPSTONE PROJECT
-                        </span>
-
-                    </div>
-
-                    <h3>
-                        VR PC Assembly & Configuration Simulator
-                    </h3>
-
-                    <p>
-                        An interactive Virtual Reality system designed to
-                      simulate the step-by-step process of assembling and 
-                      configuring a personal computer. The project was developed 
-                      to help students understand proper PC assembly procedures
-                      and avoid common hardware installation errors.
-                    </p>
-
-                    <div class="project-technologies">
-
-                        <span>Unity</span>
-                        <span>C#</span>
-                      <span>VSCode</span>
-
-                    </div>
-
-                </article>
-
-                <article class="project-card">
-
-                    <div class="project-top">
-
-                        <span class="project-number">
-                            02
-                        </span>
-
-                        <span class="project-type">
-                            WEB SYSTEM
-                        </span>
-
-                    </div>
-
-                    <h3>
-                        Customer Service & Helpdesk Management System
-                    </h3>
-
-                    <p>
-                        A web-based customer service and helpdesk
-                      management system designed to streamline service
-                      requests and complaint handling.
-                    </p>
-
-                    <div class="project-technologies">
-
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                        <span>Database</span>
-
-                    </div>
-
-                </article>
-
-            </div>
-
         </section>
 
-        <section id="contact" class="section contact-section">
-
-            <div class="section-heading">
-
-                <p>CONTACT</p>
-
-                <h2>
-                    Let's connect
-                </h2>
-
-            </div>
-
-
-            <div class="contact-layout">
-
-                <div class="contact-introduction">
-
-                    <h3>
-                       Looking for an IT professional to join your team?
-                    </h3>
-
-                    <p>
-                       I’m currently open to entry-level opportunities in
-                      a IT Support, Technical Support, Helpdesk, and related IT role.
-                    </p>
-
-                    <p>
-                        Feel free to reach out through any of the platforms
-                        below.
-                    </p>
-
+        <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">SELECTED WORK</p>
+                        <h2 id="projects-title">Selected projects</h2>
+                    </div>
+                    <p class="section-note">Project goals, my contributions, and the technical decisions behind each piece of work.</p>
                 </div>
 
-
-                <div class="contact-information">
-
-
-                    <a href="https://brobiokarl@gmail.com"
-                        class="contact-item">
-
-                        <div class="contact-icon">
-                            @
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <figure class="project-visual">
+                            <img src="project-helpdesk-preview.svg" alt="Illustrative preview of a customer service and helpdesk dashboard" loading="lazy" decoding="async">
+                            <figcaption>Illustrative preview · Screenshots to be added</figcaption>
+                        </figure>
+                        <div class="project-content">
+                            <div class="project-kicker"><span>WEB DEVELOPMENT · IT SUPPORT</span><span>01</span></div>
+                            <h3>Customer Service &amp; Helpdesk Management System</h3>
+                            <p class="project-overview">A web-based system for organizing customer information, service requests, and complaints.</p>
+                            <div class="project-problem">
+                                <h4>Problem being solved</h4>
+                                <p>Customer records needed to be organized and straightforward to store, review, and retrieve.</p>
+                            </div>
+                            <div class="project-detail-grid">
+                                <section class="project-detail" aria-label="My role and contributions">
+                                    <h4>My role &amp; contributions</h4>
+                                    <p><strong>Student Developer / Web Developer.</strong> Contributed to interface design, front-end functionality, customer information organization, and database integration.</p>
+                                </section>
+                                <section class="project-detail" aria-label="Key features">
+                                    <h4>Key features</h4>
+                                    <ul>
+                                        <li>Customer information and record management</li>
+                                        <li>Dashboard navigation and responsive layout</li>
+                                        <li>Database storage and retrieval</li>
+                                        <li>Service request and complaint handling</li>
+                                    </ul>
+                                </section>
+                            </div>
+                            <div class="project-challenge">
+                                <h4>Challenge &amp; solution</h4>
+                                <p><strong>Challenge:</strong> Organizing customer information so it could be retrieved from the database.</p>
+                                <p><strong>Approach:</strong> Structured the database and implemented JavaScript interactions to support data handling and user interaction.</p>
+                            </div>
+                            <div class="project-bottom">
+                                <div class="project-tools">
+                                    <h4>Technologies &amp; tools</h4>
+                                    <ul class="tag-list" aria-label="Technologies and tools used">
+                                        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Database integration</li>
+                                    </ul>
+                                </div>
+                                <div class="project-links" aria-label="Project links">
+                                    <p><span>GitHub</span><strong>Not available</strong></p>
+                                    <p><span>Live demo</span><strong>Not available</strong></p>
+                                </div>
+                            </div>
                         </div>
+                    </article>
 
-                        <div>
-
-                            <span>Email</span>
-
-                            <strong>
-                                brobiokarl@gmail.com
-                            </strong>
-
+                    <article class="project-card">
+                        <figure class="project-visual">
+                            <img src="project-org-preview.svg" alt="Illustrative preview of a structured organizational information website" loading="lazy" decoding="async">
+                            <figcaption>Illustrative preview · Screenshots to be added</figcaption>
+                        </figure>
+                        <div class="project-content">
+                            <div class="project-kicker"><span>INTERNSHIP · FRONT-END DEVELOPMENT</span><span>02</span></div>
+                            <h3>Internship Organizational Website</h3>
+                            <p class="project-overview">An informational website created to give users an organized online place to find organizational details and internship-related resources.</p>
+                            <div class="project-problem">
+                                <h4>Problem being solved</h4>
+                                <p>Organizational information and internship resources needed a clear, accessible online home.</p>
+                            </div>
+                            <div class="project-detail-grid">
+                                <section class="project-detail" aria-label="My role and contributions">
+                                    <h4>My role &amp; contributions</h4>
+                                    <p><strong>Web Developer / Student Developer.</strong> Designed page layouts, implemented navigation, organized content, and contributed to the site’s overall user experience.</p>
+                                </section>
+                                <section class="project-detail" aria-label="Key features">
+                                    <h4>Key features</h4>
+                                    <ul>
+                                        <li>Organizational information and resources</li>
+                                        <li>Structured pages with clear navigation</li>
+                                        <li>Responsive website layout</li>
+                                        <li>Consistent presentation of internship information</li>
+                                    </ul>
+                                </section>
+                            </div>
+                            <div class="project-challenge">
+                                <h4>Challenge &amp; solution</h4>
+                                <p><strong>Challenge:</strong> Organizing website information while maintaining a consistent, professional design.</p>
+                                <p><strong>Approach:</strong> Grouped content into clear sections, improved navigation, and applied consistent styling across pages.</p>
+                            </div>
+                            <div class="project-bottom">
+                                <div class="project-tools">
+                                    <h4>Technologies &amp; tools</h4>
+                                    <ul class="tag-list" aria-label="Technologies and tools used">
+                                        <li>HTML</li><li>CSS</li><li>JavaScript</li>
+                                    </ul>
+                                </div>
+                                <div class="project-links" aria-label="Project links">
+                                    <p><span>GitHub</span><strong>Not available</strong></p>
+                                    <p><span>Live demo</span><strong>Not available</strong></p>
+                                </div>
+                            </div>
                         </div>
+                    </article>
 
-                    </a>
-
-
-                    <a href="tel:+639753831556"
-                        class="contact-item">
-
-                        <div class="contact-icon">
-                            ☎
+                    <article class="project-card">
+                        <figure class="project-visual">
+                            <img src="project-vr-preview.svg" alt="Illustrative preview of an interactive virtual PC assembly learning interface" loading="lazy" decoding="async">
+                            <figcaption>Illustrative preview · Original screenshots available upon request</figcaption>
+                        </figure>
+                        <div class="project-content">
+                            <div class="project-kicker"><span>CAPSTONE · SOFTWARE DEVELOPMENT</span><span>03</span></div>
+                            <h3>VR PC Assembly &amp; Configuration Simulator</h3>
+                            <p class="project-overview">A guided virtual reality learning system for practicing PC assembly, configuration, and related setup activities.</p>
+                            <div class="project-problem">
+                                <h4>Problem being solved</h4>
+                                <p>Students need clear guidance through PC assembly procedures to understand component installation and avoid common hardware errors.</p>
+                            </div>
+                            <div class="project-detail-grid">
+                                <section class="project-detail" aria-label="My role and contributions">
+                                    <h4>My role &amp; contributions</h4>
+                                    <p><strong>Student Developer / Capstone Project Developer.</strong> Developed the 3D assembly simulation and interactive components, designed the interface, created guided learning activities, and contributed to testing and system functionality.</p>
+                                </section>
+                                <section class="project-detail" aria-label="Key features">
+                                    <h4>Key features</h4>
+                                    <ul>
+                                        <li>Interactive 3D PC assembly and component installation</li>
+                                        <li>BIOS configuration simulation</li>
+                                        <li>Guided operating system and software installation</li>
+                                        <li>Hardware learning activities and knowledge quizzes</li>
+                                    </ul>
+                                </section>
+                            </div>
+                            <div class="project-challenge">
+                                <h4>Challenge &amp; solution</h4>
+                                <p><strong>Challenge:</strong> Making PC assembly interactive while keeping component installation procedures clear.</p>
+                                <p><strong>Approach:</strong> Used interactive 3D objects and step-by-step instructions to explain the assembly process.</p>
+                            </div>
+                            <div class="project-bottom">
+                                <div class="project-tools">
+                                    <h4>Technologies &amp; tools</h4>
+                                    <ul class="tag-list" aria-label="Technologies and tools used">
+                                        <li>Unity</li><li>C#</li><li>Virtual reality</li><li>VS Code</li>
+                                    </ul>
+                                </div>
+                                <div class="project-links" aria-label="Project links">
+                                    <p><span>GitHub</span><strong>Not available</strong></p>
+                                    <p><span>Live demo</span><strong>Not available</strong></p>
+                                </div>
+                            </div>
                         </div>
-
-                        <div>
-
-                            <span>Phone</span>
-
-                            <strong>
-                                +63 975 383 1556
-                            </strong>
-
-                        </div>
-
-                    </a>
-
-                    <a href="https://github.com/JohnkarlBrobio"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="contact-item">
-
-                        <div class="contact-icon">
-                            GH
-                        </div>
-
-                        <div>
-
-                            <span>GitHub</span>
-
-                            <strong>
-                                github.com/JohnkarlBrobio
-                            </strong>
-
-                        </div>
-
-                    </a>
-
-
-                    <a href="https://www.linkedin.com/in/john-karl-brobio-143b913a7?utm_source=share_via&utm_content=profile&utm_medium=member_android"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="contact-item">
-
-                        <div class="contact-icon">
-                            IN
-                        </div>
-
-                        <div>
-
-                            <span>LinkedIn</span>
-
-                            <strong>
-                                linkedin.com/in/Johnkarlbrobio
-                            </strong>
-
-                        </div>
-
-                    </a>
-
-
+                    </article>
                 </div>
-
+                <p class="project-footnote">Project previews are original illustrations, not screenshots of the finished applications. Repository and demo links were not provided.</p>
             </div>
-
-
-            <div class="availability">
-
-                <span class="status-dot"></span>
-
-                <span>
-                    Open to work and new opportunities
-                </span>
-
-            </div>
-
         </section>
 
+        <section class="section experience-section" id="experience" aria-labelledby="experience-title">
+            <div class="container experience-layout">
+                <div class="section-intro">
+                    <p class="eyebrow">LEARNING BY DOING</p>
+                    <h2 id="experience-title">Relevant experience</h2>
+                    <p class="section-note">My internship gave me the chance to apply IT skills in a professional, service-oriented environment.</p>
+                </div>
+                <article class="experience-card">
+                    <div class="experience-topline">
+                        <span class="experience-label">INTERNSHIP / OJT</span>
+                        <span class="experience-date">FEB — MAY 2026</span>
+                    </div>
+                    <h3>Information Technology Intern</h3>
+                    <p class="experience-company">Parole and Probation Administration</p>
+                    <p class="experience-summary">Supported day-to-day information management and contributed to a web-based solution for recording and organizing data.</p>
+                    <ul class="experience-list">
+                        <li>Encoded and organized client records with attention to accuracy.</li>
+                        <li>Assisted with biometric information processing and record keeping.</li>
+                        <li>Developed a web-based tool to simplify data recording and management for staff.</li>
+                        <li>Applied programming, database, and troubleshooting skills to workplace tasks.</li>
+                    </ul>
+                    <ul class="tag-list" aria-label="Experience areas">
+                        <li>Web development</li><li>Data management</li><li>Troubleshooting</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="section services-section" id="services" aria-labelledby="services-title">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">WAYS I CAN HELP</p>
+                        <h2 id="services-title">Practical help, thoughtful solutions.</h2>
+                    </div>
+                    <p class="section-note">Areas I’m prepared to contribute to as I continue growing my professional experience.</p>
+                </div>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <span class="service-icon" aria-hidden="true">01</span>
+                        <h3>IT support</h3>
+                        <p>Friendly first-line help with computer setup, common hardware and software issues, and everyday troubleshooting.</p>
+                    </article>
+                    <article class="service-card">
+                        <span class="service-icon" aria-hidden="true">02</span>
+                        <h3>Front-end development</h3>
+                        <p>Responsive, accessible web pages built with clear structure and attention to the details people interact with.</p>
+                    </article>
+                    <article class="service-card">
+                        <span class="service-icon" aria-hidden="true">03</span>
+                        <h3>Web design</h3>
+                        <p>Simple, consistent interface layouts that make information easier to navigate and understand.</p>
+                    </article>
+                    <article class="service-card">
+                        <span class="service-icon" aria-hidden="true">04</span>
+                        <h3>AI &amp; workflow automation</h3>
+                        <p>An emerging focus: exploring small, human-reviewed automations that can make repetitive digital tasks more manageable.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+            <div class="container contact-panel">
+                <div class="contact-copy">
+                    <p class="eyebrow">HAVE A ROLE OR PROJECT IN MIND?</p>
+                    <h2 id="contact-title">Let’s make something work better.</h2>
+                    <p>I’m open to entry-level opportunities in IT support, front-end development, and related technology roles. I’d be glad to hear from you.</p>
+                    <a class="button button-light" href="mailto:brobiokarl@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="contact-links" aria-label="Contact and social links">
+                    <a href="mailto:brobiokarl@gmail.com">
+                        <span class="contact-link-label">EMAIL</span>
+                        <span class="contact-link-value">brobiokarl@gmail.com</span>
+                        <span class="contact-arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <a href="tel:+639753831556">
+                        <span class="contact-link-label">PHONE</span>
+                        <span class="contact-link-value">+63 975 383 1556</span>
+                        <span class="contact-arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <a href="https://github.com/JohnkarlBrobio" target="_blank" rel="noopener noreferrer">
+                        <span class="contact-link-label">GITHUB</span>
+                        <span class="contact-link-value">JohnkarlBrobio</span>
+                        <span class="contact-arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/john-karl-brobio-143b913a7" target="_blank" rel="noopener noreferrer">
+                        <span class="contact-link-label">LINKEDIN</span>
+                        <span class="contact-link-value">John Karl Brobio</span>
+                        <span class="contact-arrow" aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer>
-
-        <div class="footer-content">
-
-            <div>
-
-                <strong>
-                    John Karl<span>.</span>
-                </strong>
-
-                <p>
-                    IT Graduate • IT Support • Technology Support • Web Development
-                </p>
-
-            </div>
-
-
-            <p class="copyright">
-                © 2026 John Karl Brobio. All Rights Reserved.
-            </p>
-
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="brand footer-brand" href="#home">
+                <span class="brand-mark" aria-hidden="true">JK</span>
+                <span>John Karl<span class="brand-period">.</span></span>
+            </a>
+            <p>IT Support · Front-End Development · Curious about what’s next.</p>
+            <span class="footer-copyright">© 2026 John Karl Brobio</span>
         </div>
-
     </footer>
-
-
-    <script src="script.js"></script>
-
 </body>
-
 </html>
